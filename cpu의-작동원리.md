@@ -27,6 +27,8 @@
 ### cpu 내부에서 일시적으로 저장하는 장치이다. 속도가 가장빠른 메모리이다.
 ### SSD -> RAM -> CACHE -> REGISTER 순으로 속도가 빠르다(가격UP)
 # REGISTER(레지스터) 
+![KakaoTalk_20250918_174414725](https://github.com/user-attachments/assets/18e582c9-901f-424c-a538-a8c14643090d)
+
 ## 프로그램 카운터 
 
 ## 메모리 주소 레지스터 
@@ -46,6 +48,5 @@
 ### 명령어 레지스터에 있는 명령어를 받아 해석하고 실행할 시스템에게 지시를 보낸다.
 ## ALU (산술 논리 연산을 실행한다.)
 ### 산술 논리 연산을 실행한다.
-![KakaoTalk_20250918_174414725](https://github.com/user-attachments/assets/18e582c9-901f-424c-a538-a8c14643090d)
 
 
